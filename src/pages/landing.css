@@ -1,0 +1,17 @@
+.home-section{
+  width: 100%;
+  min-height: 70vh;
+  background-image: url(https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  backdrop-filter: blur(10px);
+}
+
+.testinamial-section img{
+  max-width: 300px;
+  border: none;
+  border-radius: 50%;
+  margin-top: 20px;
+}

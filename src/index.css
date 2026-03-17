@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+  font-family: "Jost", sans-serif;
+}
+
+@import "tailwindcss";
+
+.bgAuth {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url(https://images.pexels.com/photos/1693626/pexels-photo-1693626.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  backdrop-filter: blur(10px);
+}
+
+#card{
+  width: 400px;
+  height: 500px;
+}
+
+.box{
+  height: 80px;
+  width: 400px;
+}
